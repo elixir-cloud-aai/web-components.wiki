@@ -1,0 +1,2 @@
+Welcome to the web-components wiki!
+GA4GH Web components are the reusable custom elements that can be utilized in your web apps & web pages independently irrespective of what framework/library you are using to build the frontend. These components will mainly serve the Elixir Cloud & AII for managing their services.
